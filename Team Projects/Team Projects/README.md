@@ -16,5 +16,4 @@ Projects developed through teamwork and collaboration.
 ### 4. Team-4
 [View Repository](https://github.com/mustafajoudeh/Team-4)
 
-### 5. One Day Project
-[View Repository](https://github.com/abdullahabodayya-jpg/one-day-project)
+
